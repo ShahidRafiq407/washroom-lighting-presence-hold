@@ -18,6 +18,16 @@ flowchart TD
 - The controller uses an idle timer after activity stops.
 - The ambient-light input provides a daytime override.
 
+## Components
+
+| Component | Use | Verified model or detail |
+| --- | --- | --- |
+| Arduino-compatible controller | Lighting control | Exact board model not stated in v3 sketch |
+| Ultrasonic distance module | Doorway detection | Trigger and echo interface |
+| PIR sensor | Movement hold input | Digital input |
+| Ambient light sensor | Daylight override | Digital input |
+| Relay module | Light output control | Active-LOW firmware assignment |
+
 ## Pin assignments
 
 | Board | Signal | Pin | Notes |
@@ -41,3 +51,7 @@ flowchart TD
 ## Source files
 
 - [source/firmware/washroom_autolight_v3/washroom_autolight_v3.ino](source/firmware/washroom_autolight_v3/washroom_autolight_v3.ino)
+
+## Release notes
+
+- The public source is the original v3 sketch. It differs from v4.1 by holding the relay on in response to PIR movement.
