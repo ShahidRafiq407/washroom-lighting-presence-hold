@@ -17,3 +17,27 @@ flowchart TD
 
 - The controller uses an idle timer after activity stops.
 - The ambient-light input provides a daytime override.
+
+## Pin assignments
+
+| Board | Signal | Pin | Notes |
+| --- | --- | --- | --- |
+| Arduino (board unspecified) | Ultrasonic trigger | Digital 9 | Output |
+| Arduino (board unspecified) | Ultrasonic echo | Digital 8 | Input |
+| Arduino (board unspecified) | PIR movement sensor | Digital 3 | Input |
+| Arduino (board unspecified) | Ambient light sensor | Digital 2 | Dark state is HIGH in firmware |
+| Arduino (board unspecified) | Light relay control | Digital 7 | Active-LOW output |
+
+## Setup and verification
+
+1. Use an indicator or a low-voltage load to observe the relay output.
+2. Simulate doorway entry in a dark test condition, then trigger the PIR input to verify the hold behavior.
+3. Stop motion and verify timeout behavior. Repeat in a light condition to verify the daylight override.
+
+## Configuration notes
+
+- This earlier firmware revision uses a PIR hold input. The separate v4.1 revision uses an ultrasonic toggle instead.
+
+## Source files
+
+- [source/firmware/washroom_autolight_v3/washroom_autolight_v3.ino](source/firmware/washroom_autolight_v3/washroom_autolight_v3.ino)
