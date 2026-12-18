@@ -2,6 +2,8 @@
 
 An earlier automatic-lighting revision that uses ultrasonic entry detection and a PIR sensor to keep the light on while movement continues.
 
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Washroom Lighting with Presence Hold guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/washroom-lighting-with-presence-hold/).
+
 **Stage** · Firmware prototype
 
 ## System overview
@@ -55,3 +57,7 @@ flowchart TD
 ## Release notes
 
 - The public source is the original v3 sketch. It differs from v4.1 by holding the relay on in response to PIR movement.
+
+## Built by SMB Robotics
+
+This project was built and tested by [SMB Robotics](https://smbrobotic.com/), an engineering team in Pakistan. Browse more open builds in our [ESP32 project ideas we have actually built](https://smbrobotic.com/esp32-project-ideas/). Need a custom version? See our [custom robotics services](https://smbrobotic.com/custom-robotics-services/) and [custom PCB design services](https://smbrobotic.com/custom-pcb-design-services/).
