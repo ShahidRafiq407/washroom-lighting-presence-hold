@@ -2,7 +2,7 @@
 
 An earlier automatic-lighting revision that uses ultrasonic entry detection and a PIR sensor to keep the light on while movement continues.
 
-**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Washroom Lighting with Presence Hold guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/washroom-lighting-with-presence-hold/).
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Washroom Lighting with Presence Hold guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/automatic-washroom-light/).
 
 **Stage** · Firmware prototype
 
